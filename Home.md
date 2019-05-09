@@ -3,7 +3,7 @@ IntelliJ Settings
 * 공통 적용할 설정의 범위* 
   * Code Style (schemes)
   * EqualsHashCodeTemplates
-  * Refactoring (질문)
+  * Refactoring
   * ToStringTemplates
 
 * 공통 설정 파일
